@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F5F8F1"
+    android:padding="16dp">
+
+    <!-- HEADER -->
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Kelola Data Serangga"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="#23452F"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Atur informasi serangga dalam katalog"
+                android:textSize="11sp"
+                android:textColor="#829080"/>
+
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/btnTambahKelola"
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:background="#205C3B"
+            android:gravity="center"
+            android:paddingStart="15dp"
+            android:paddingEnd="15dp"
+            android:text="+ Tambah"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:textSize="12sp"/>
+
+    </LinearLayout>
+
+    <!-- PENCARIAN -->
+
+    <EditText
+        android:id="@+id/edtCariKelola"
+        android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="12dp"
+        android:background="@drawable/bg_input_kelola"
+        android:hint="⌕  Cari data serangga..."
+        android:textSize="12sp"
+        android:paddingStart="13dp"
+        android:paddingEnd="13dp"
+        android:singleLine="true"
+        android:textColor="#23452F"
+        android:textColorHint="#929B8E"/>
+
+    <!-- DAFTAR SERANGGA -->
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:id="@+id/daftarKelola"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"/>
+
+    </ScrollView>
+
+    <!-- NAVIGASI BAWAH -->
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:background="#FFFFFF">
+
+        <TextView
+            android:id="@+id/navBeranda"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="⌂ Beranda"
+            android:textSize="10sp"
+            android:textColor="#205C3B"/>
+
+        <TextView
+            android:id="@+id/navKatalog"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="▦ Katalog"
+            android:textSize="10sp"
+            android:textColor="#205C3B"/>
+
+        <TextView
+            android:id="@+id/navKategori"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="▤ Kategori"
+            android:textSize="10sp"
+            android:textColor="#205C3B"/>
+
+        <TextView
+            android:id="@+id/navKelola"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="⚙ Kelola"
+            android:textSize="10sp"
+            android:textStyle="bold"
+            android:textColor="#205C3B"/>
+
+    </LinearLayout>
+
+</LinearLayout>

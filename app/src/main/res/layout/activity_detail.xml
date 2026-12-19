@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F5F8F1">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <!-- HEADER -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="🦋  Detail Serangga"
+                android:textColor="#285C36"
+                android:textSize="23sp"
+                android:textStyle="bold"
+                android:paddingBottom="18dp"/>
+
+            <!-- FOTO SERANGGA -->
+            <ImageView
+                android:id="@+id/imgSerangga"
+                android:layout_width="match_parent"
+                android:layout_height="230dp"
+                android:scaleType="centerCrop"
+                android:background="#E5EFDE"
+                android:src="@android:drawable/ic_menu_gallery"/>
+
+            <!-- NAMA -->
+            <TextView
+                android:id="@+id/txtNama"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:text="Nama Serangga"
+                android:textColor="#285C36"
+                android:textSize="25sp"
+                android:textStyle="bold"/>
+
+            <!-- NAMA ILMIAH -->
+            <TextView
+                android:id="@+id/txtIlmiah"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:text="Nama ilmiah"
+                android:textColor="#819080"
+                android:textSize="14sp"
+                android:textStyle="italic"/>
+
+            <!-- KARAKTERISTIK -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="25dp"
+                android:text="Karakteristik"
+                android:textColor="#285C36"
+                android:textSize="18sp"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:id="@+id/txtKarakteristik"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:padding="16dp"
+                android:background="#FFFFFF"
+                android:text="Karakteristik serangga"
+                android:textColor="#536354"
+                android:textSize="14sp"
+                android:lineSpacingExtra="5dp"/>
+
+            <!-- HABITAT -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:text="🌿 Habitat"
+                android:textColor="#285C36"
+                android:textSize="18sp"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:id="@+id/txtHabitat"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:padding="16dp"
+                android:background="#FFFFFF"
+                android:text="Habitat serangga"
+                android:textColor="#536354"
+                android:textSize="14sp"
+                android:lineSpacingExtra="5dp"/>
+
+            <!-- MAKANAN -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:text="🍃 Makanan"
+                android:textColor="#285C36"
+                android:textSize="18sp"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:id="@+id/txtMakanan"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:padding="16dp"
+                android:background="#FFFFFF"
+                android:text="Makanan serangga"
+                android:textColor="#536354"
+                android:textSize="14sp"
+                android:lineSpacingExtra="5dp"/>
+
+            <!-- PERAN EKOSISTEM -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:text="🌎 Peran dalam Ekosistem"
+                android:textColor="#285C36"
+                android:textSize="18sp"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:id="@+id/txtPeran"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:padding="16dp"
+                android:background="#FFFFFF"
+                android:text="Peran serangga"
+                android:textColor="#536354"
+                android:textSize="14sp"
+                android:lineSpacingExtra="5dp"/>
+
+            <!-- TOMBOL KEMBALI -->
+            <Button
+                android:id="@+id/btnKembali"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginTop="25dp"
+                android:layout_marginBottom="15dp"
+                android:backgroundTint="#285C36"
+                android:text="← Kembali ke Katalog"
+                android:textAllCaps="false"
+                android:textColor="#FFFFFF"/>
+
+        </LinearLayout>
+    </ScrollView>
+
+</LinearLayout>

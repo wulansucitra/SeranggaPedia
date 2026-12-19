@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "531289176279",
+    "firebase_url": "https://seranggapedia-f3be5-default-rtdb.firebaseio.com",
+    "project_id": "seranggapedia-f3be5",
+    "storage_bucket": "seranggapedia-f3be5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:531289176279:android:56b905c558b4dbe9e75892",
+        "android_client_info": {
+          "package_name": "com.example.seranggapedia"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBI55T4nz6JyyBER-Owx_AfhGcMy47Fn8Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
